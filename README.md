@@ -42,7 +42,7 @@ SELECT *
 FROM students;
 ```
 
-![Query ALL Result in students table](all_students.png)
+![Query ALL Result in students table](students_data.png)
 
 ## 📊 Key Findings
 After filtering for international students (`inter_dom = 'Inter'`) and grouping by the length of stay, the analysis revealed:
